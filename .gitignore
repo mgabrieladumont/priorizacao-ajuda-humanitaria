@@ -1,0 +1,17 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+notebooks/outputs/
+out.log
+
+# SO / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
